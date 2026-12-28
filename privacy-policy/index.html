@@ -258,7 +258,7 @@
 <div class="page-header">
   <h1>Privacy <span>Policy</span></h1>
   <p>What we collect, why we collect it, and what you can do about it.</p>
-  <div class="updated-pill">Last updated February 25, 2026</div>
+  <div class="updated-pill">Last updated December 28, 2026</div>
 </div>
 
 <!-- POLICY -->
@@ -281,7 +281,8 @@
 
     <h3>Profile &amp; Location Information</h3>
     <ul>
-      <li><strong>Zip Code:</strong> used to show you meetups and groups near you and to connect you with members in your area. Zip code is the only location signal we collect &mdash; the App does not request or use precise GPS/device location.</li>
+      <li><strong>Zip Code:</strong> used to show you meetups and groups near you and to connect you with members in your area.</li>
+      <li><strong>Device Location:</strong> if you allow it, we use your device&rsquo;s approximate location to show nearby places first when you search for an address. This is sent to Google to get those results, and we don&rsquo;t save it to your account.</li>
       <li><strong>Profile Picture:</strong> if you choose to add one.</li>
     </ul>
 
@@ -291,6 +292,9 @@
       <li>Meetups you organize or RSVP to, including your RSVP status.</li>
       <li>Messages you send in group chats.</li>
     </ul>
+
+    <h3>Purchases &amp; Subscriptions</h3>
+    <p>Premium subscriptions are paid through Apple or Google. We don&rsquo;t receive your card details. We use RevenueCat to manage subscriptions, and we store your subscription status.</p>
 
     <h3>Information From Device Permissions</h3>
     <p>We request the following permissions, which you can grant or deny through your device settings:</p>
@@ -304,7 +308,8 @@
           <tr><td>Photo Library</td><td>To let you select an existing photo for your profile or to share in a group. We only access photos you actively choose to select.</td></tr>
           <tr><td>Calendar</td><td>To add meetups you&rsquo;ve RSVP&rsquo;d to onto your device calendar, at your request. We do not read your existing calendar events.</td></tr>
           <tr><td>Camera</td><td>To let you take a new photo for your profile or to share directly in a group chat.</td></tr>
-          <tr><td>Contacts</td><td>To let you invite people to a group from your contact list. We do not upload or store your full contact list on our servers &mdash; it&rsquo;s used locally on your device to help you pick who to invite, and we only retain contact info for people you actually invite.</td></tr>
+          <tr><td>Contacts</td><td>If you allow access to your contacts, we send their email addresses and phone numbers to our servers to find people who already use GroupThat. We use them only for that check and don&rsquo;t save them. We keep details only for people you choose to invite.</td></tr>
+          <tr><td>Location</td><td>To show nearby places first when you search for an address.</td></tr>
         </tbody>
       </table>
     </div>
@@ -329,49 +334,59 @@
 
     <h2><span class="num">4.</span> In-App Chat &amp; Advertising</h2>
     <p>The App includes an internal chat feature for group members, which may include promotional or sponsored content.</p>
-    <p>Advertising within the App is <strong>targeted</strong>, meaning ads are selected based on factors like your general area (zip code) or the type of group/meetup you&rsquo;re part of. Importantly:</p>
+    <p>Advertising within the App is <strong>targeted</strong>, meaning ads are selected based on factors like your general area (zip code), the type of group/meetup you&rsquo;re part of, or the group interests described in Section 6 (AI Features). We don&rsquo;t currently have any third-party ad networks connected in the App. If that changes, we&rsquo;ll update this policy. Importantly:</p>
     <ul>
       <li>Advertisers and ad partners do <strong>not</strong> receive your name, phone number, email address, or exact identity.</li>
       <li>Advertisers and ad partners do <strong>not</strong> see the contents of your chat messages.</li>
       <li>We do not sell your personal information to advertisers.</li>
     </ul>
-    <p>If you are a California resident, you may have the right to opt out of &ldquo;sharing&rdquo; for cross-context behavioral advertising under the CCPA/CPRA &mdash; see Section 7.</p>
+    <p>If you are a California resident, you may have the right to opt out of &ldquo;sharing&rdquo; for cross-context behavioral advertising under the CCPA/CPRA &mdash; see Section 8.</p>
 
     <h2><span class="num">5.</span> How We Share Information</h2>
     <p>We do not sell your personal data. We share information only with service providers who help us operate the App, such as:</p>
     <ul>
       <li><strong>Google</strong> and <strong>Apple</strong> &mdash; for sign-in authentication.</li>
       <li><strong>Clerk</strong>, <strong>MongoDB</strong>, and <strong>Supabase</strong> &mdash; to store and manage account and app data securely.</li>
-      <li><strong>Various ad networks</strong> &mdash; to serve targeted advertising as described in Section 4.</li>
+      <li><strong>Anthropic</strong> &mdash; for AI features, as described in Section 6.</li>
+      <li><strong>RevenueCat</strong> &mdash; to manage subscriptions.</li>
+      <li><strong>Resend</strong> &mdash; to send email.</li>
+      <li><strong>Expo</strong> &mdash; for push notifications and app updates.</li>
+      <li><strong>Vercel</strong> &mdash; for hosting.</li>
+      <li><strong>Google Places</strong> &mdash; for address search.</li>
     </ul>
-    <p>These providers may only use your data to provide services to us, not for their own independent purposes, except as described for advertising.</p>
+    <p>These providers may only use your data to provide services to us, not for their own independent purposes.</p>
     <p>We may also disclose information if required by law, or to protect the rights, safety, and security of GroupThat, our users, or the public.</p>
 
-    <h2><span class="num">6.</span> Data Retention</h2>
+    <h2><span class="num">6.</span> AI Features</h2>
+    <p>Gus, our AI assistant, helps you set up groups and meetups. When you use Gus, we send your messages, any photos you share with him, and the names, places and schedules of groups you run to our AI provider, Anthropic, along with a coded ID that doesn&rsquo;t name you. We don&rsquo;t store those photos, and we delete Gus chats about 24 hours after your last message. Gus can make mistakes, so please check details before confirming.</p>
+    <p>We also use Anthropic to analyze group information and chat messages, with member names removed, to understand group interests, places and businesses mentioned, and feedback about the app. We use this to improve GroupThat and to decide which ads are relevant. We don&rsquo;t give advertisers your messages or identity.</p>
+    <p>Anthropic processes this information for us, does not use it to train its AI models by default, and generally deletes it within 30 days.</p>
+
+    <h2><span class="num">7.</span> Data Retention</h2>
     <p>We retain your information for as long as your account is active. If you delete your account, we delete or anonymize your personal information within 7 business days, except where we&rsquo;re required to retain it for legal or security purposes.</p>
 
-    <h2><span class="num">7.</span> Your Rights &amp; Choices</h2>
+    <h2><span class="num">8.</span> Your Rights &amp; Choices</h2>
     <ul>
       <li><strong>Access &amp; Correction:</strong> You can view and update most of your profile information within the App.</li>
       <li><strong>Notifications:</strong> You can disable push notifications at any time in your device settings.</li>
-      <li><strong>Permissions:</strong> You can revoke Camera, Contacts, Photo Library, or Calendar access at any time in your device settings; some features may stop working if you do.</li>
+      <li><strong>Permissions:</strong> You can revoke Camera, Contacts, Photo Library, Calendar, or Location access at any time in your device settings; some features may stop working if you do.</li>
       <li><strong>Deletion:</strong> You may request deletion of your account and associated data at any time by contacting us at the email below.</li>
       <li><strong>California Residents (CCPA/CPRA):</strong> You have the right to know what personal information we collect, to request deletion, and to opt out of &ldquo;sharing&rdquo; of your information for cross-context behavioral advertising. To opt out, contact us at the email below.</li>
     </ul>
 
-    <h2><span class="num">8.</span> Children&rsquo;s Privacy</h2>
+    <h2><span class="num">9.</span> Children&rsquo;s Privacy</h2>
     <p>The App is intended for users 13 and older. We do not knowingly collect personal information from children under 13. Because groups are formed by direct invite link rather than public discovery, we rely on this closed-invite model plus this age restriction to limit exposure &mdash; but we do not verify age at signup. If we become aware that we&rsquo;ve collected personal information from a child under 13, we will delete it.</p>
 
-    <h2><span class="num">9.</span> User Content &amp; Moderation</h2>
+    <h2><span class="num">10.</span> User Content &amp; Moderation</h2>
     <p>Group chats are user-generated content. GroupThat provides <strong>minimal moderation</strong> of chat messages &mdash; we do not review messages before they&rsquo;re sent, and we rely primarily on users to report inappropriate content. We may review reported content and remove users or content that violates our terms of service.</p>
 
-    <h2><span class="num">10.</span> Security</h2>
+    <h2><span class="num">11.</span> Security</h2>
     <p>We use reasonable administrative, technical, and physical safeguards to protect your information. No method of transmission or storage is 100% secure, and we cannot guarantee absolute security.</p>
 
-    <h2><span class="num">11.</span> Changes to This Policy</h2>
+    <h2><span class="num">12.</span> Changes to This Policy</h2>
     <p>We may update this Privacy Policy from time to time. We&rsquo;ll notify you of material changes through the App or by other reasonable means, and update the &ldquo;Last updated&rdquo; date above.</p>
 
-    <h2><span class="num">12.</span> Contact Us</h2>
+    <h2><span class="num">13.</span> Contact Us</h2>
     <p>If you have questions about this Privacy Policy or want to request account/data deletion, contact us at:</p>
     <div class="contact-card">
       <a href="mailto:dallin.hull@outlook.com">dallin.hull@outlook.com</a>
